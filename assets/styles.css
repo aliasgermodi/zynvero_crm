@@ -39,3 +39,33 @@
 @media(max-width:1000px){.showcase-slide{grid-template-columns:1fr}.showcase-copy{padding:10px 30px 30px}.showcase-viewport{min-height:0}.showcase-copy h3{font-size:28px;margin:10px 0}.showcase-footnote{margin-top:12px}}
 @media(max-width:600px){.showcase-section{padding:65px 0}.showcase-shell{border-radius:17px}.showcase-copy{padding:13px 20px 22px}.showcase-copy h3{font-size:24px}.showcase-copy>p{font-size:13px}.showcase-controls{padding:10px 14px;gap:10px}.showcase-arrow{width:35px;height:35px}.showcase-dots{gap:7px}.showcase-dots button{width:8px;height:8px}.showcase-dots button[aria-selected="true"]{width:21px}.showcase-count{font-size:10px;min-width:39px}.showcase-fallback{min-height:250px}.fallback-screen{min-height:150px}}
 @media(prefers-reduced-motion:reduce){.showcase-dots button{transition:none}}
+
+/* Unified customer product tour */
+.showcase-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 22px}
+.showcase-filters button{font:inherit;font-size:13px;font-weight:650;color:#405473;background:#fff;border:1px solid #dce4f4;border-radius:99px;padding:9px 17px;cursor:pointer}
+.showcase-filters button[aria-pressed="true"]{background:#315bd8;color:#fff;border-color:#315bd8}
+.showcase-filters button:focus-visible,.showcase-detail:focus-visible,.brochure-links a:focus-visible{outline:3px solid #7595ff;outline-offset:3px}
+.showcase-slide{min-height:410px}
+.showcase-real{padding:30px 24px 35px;background:radial-gradient(ellipse at 50% 45%,#fff 0,#edf2fc 80%);display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.showcase-image-link{display:block;width:100%;min-width:0}
+.showcase-image-link[hidden]{display:none!important}
+.showcase-image-link img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.laptop-display{width:94%;padding:9px;background:#202631;border:1px solid #4d5664;border-radius:13px 13px 5px 5px;box-shadow:0 15px 30px #10203d24}
+.laptop-display img{border-radius:4px;background:#fff}
+.laptop-base{width:100%;height:12px;border-radius:0 0 65% 65%;background:linear-gradient(180deg,#cdd3db 0%,#a8b0bd 70%,#7b8594 100%);position:relative;box-shadow:0 13px 20px #21355b22}
+.laptop-base:before{content:"";position:absolute;left:42%;width:16%;height:4px;background:#858f9c;border-radius:0 0 6px 6px}
+.showcase-copy{padding:30px 32px}
+.showcase-detail{display:inline-block;color:#315bd8;font-weight:700;font-size:13px;margin-top:14px;text-decoration:none}
+.showcase-dots{flex-wrap:wrap;gap:9px}
+.showcase-dots button[hidden]{display:none!important}
+.showcase-arrow{flex-shrink:0}.showcase-arrow:disabled{opacity:.4;cursor:default}
+.showcase-brochures{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;align-items:center;margin-top:34px;padding:26px;border:1px solid #e0e7f8;border-radius:20px;background:#fff;scroll-margin-top:100px}
+.showcase-brochures h3{font-size:24px;line-height:1.25;margin:8px 0;color:#14284e;letter-spacing:-.5px}
+.showcase-brochures p{font-size:14px;color:#65738c;margin:0;line-height:1.55}
+.brochure-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.brochure-links a{display:flex;flex-direction:column;gap:7px;align-items:flex-start;border:1px solid #e0e7f8;border-radius:12px;padding:14px;color:#14284e;text-decoration:none;background:#f8faff}
+.brochure-links a:hover{border-color:#6484ed;background:#f0f4ff}
+.brochure-links a>span{font-size:12px;font-weight:800;color:#315bd8;border-radius:6px;background:#e5ecff;padding:5px 8px}
+.brochure-links a>strong{font-size:14px}.brochure-links a>small{color:#65738c;font-size:11px}
+@media(max-width:1000px){.showcase-slide{min-height:0}.showcase-real{padding:24px 25px}.showcase-brochures{grid-template-columns:1fr}.showcase-copy{padding:24px 30px}}
+@media(max-width:600px){.showcase-filters{gap:6px;margin-bottom:14px}.showcase-filters button{font-size:11px;padding:7px 10px}.showcase-real{padding:20px 13px}.laptop-display{padding:5px;border-radius:8px 8px 3px 3px}.laptop-base{height:8px}.showcase-copy{padding:18px 20px 24px}.showcase-dots{gap:6px}.showcase-dots button{width:7px;height:7px}.showcase-dots button[aria-selected="true"]{width:16px}.showcase-brochures{padding:18px;margin-top:24px}.brochure-links{gap:6px}.brochure-links a{padding:10px 7px}.brochure-links a>strong{font-size:12px}}
